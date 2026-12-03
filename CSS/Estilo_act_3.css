@@ -1,0 +1,28 @@
+h1{
+    font-size: 25pt;
+    font-family: Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    color:blue;
+    background-color: aquamarine;
+    text-align: center;
+}
+
+h2{
+    color:blue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h3{
+    font-size: 15pt;
+}
+
+p{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: justify;
+
+}
+
+.p1{
+    text-align: center;
+    font-size: 15pt;
+}
